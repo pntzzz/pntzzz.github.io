@@ -1,0 +1,20 @@
+[
+    {
+        "id": "6892ca7d21a30",
+        "titulo": "antony",
+        "descripcion": "comprara pkumas",
+        "ubicacion": "sandia",
+        "estado": "en_proceso",
+        "fecha": "05\/08\/2025 21:22:37",
+        "usuario": "anthony"
+    },
+    {
+        "id": "6892d9982f397",
+        "titulo": "antony",
+        "descripcion": "coomprar hnohjas",
+        "ubicacion": "garrafon",
+        "estado": "finalizada",
+        "fecha": "05\/08\/2025 22:27:04",
+        "usuario": "anthony"
+    }
+]
